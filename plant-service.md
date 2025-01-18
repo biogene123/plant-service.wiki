@@ -1,0 +1,3 @@
+Creative Biogene has a professional genetic research team to provide customers with multi-faceted, high-quality, low-cost transgenic [plant service](https://www.creative-biogene.com/services/transgenic-plant-service.html) to meet the different needs of the scientists and researchers. We have a complete botany research platform and experimental conditions, and a highly skilled research team to make sure that the service is completed with high-quality.
+
+Transgenic plants contain foreign genes and can be stably inherited to the next generation. Transgenic technology is used extensively because transgenic plants improve the ability to resist pests and diseases, increase the yield per unit area, and cultivate new varieties. 
